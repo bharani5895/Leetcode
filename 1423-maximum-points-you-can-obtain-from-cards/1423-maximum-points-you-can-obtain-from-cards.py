@@ -1,14 +1,22 @@
 class Solution:
-    def maxScore(self, cardPoints: List[int], k: int) -> int:
-        n = len(cardPoints)
+    def maxScore(self, arr: List[int], k: int) -> int:
+        n = len(arr)
+        k=n-k
+        currsum=0
+        arrsum=0
+        for i in range(n):
+            if i<k:
+                currsum+=arr[i]
+            arrsum+=arr[i]
+        i=0
+        j=k-1
+        minsum=currsum
+
+        while j+1<n:
+            currsum=currsum-arr[i]+arr[j+1]
+            i+=1
+            j+=1
+            minsum=min(currsum,minsum)
         
-        # Take all k cards from the left first
-        current_sum = sum(cardPoints[:k])
-        max_sum = current_sum
+        return arrsum-minsum
         
-        # Swap cards from the left side with cards from the right side one by one
-        for i in range(1, k + 1):
-            current_sum += cardPoints[-i] - cardPoints[k - i]
-            max_sum = max(max_sum, current_sum)
-            
-        return max_sum
