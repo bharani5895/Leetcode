@@ -13,7 +13,9 @@ class Solution:
             after=curr.next
         
         while curr.next is not None:
+            #checks the duplicate
             if curr.val==after.val:
+                
                 curr.next=after.next
                 after.next=curr.next
             
