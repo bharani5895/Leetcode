@@ -356,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bharani5895/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/bharani5895/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/bharani5895/Leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/bharani5895/Leetcode/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/bharani5895/Leetcode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/bharani5895/Leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/bharani5895/Leetcode/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
 ## Binary Tree
 |  |
 | ------- |
@@ -498,4 +501,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/bharani5895/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/bharani5895/Leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/bharani5895/Leetcode/tree/master/0695-max-area-of-island) |
+## Graph Theory
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/bharani5895/Leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
