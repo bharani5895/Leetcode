@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/bharani5895/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/bharani5895/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/bharani5895/Leetcode/tree/master/0070-climbing-stairs) |
+| [0166-fraction-to-recurring-decimal](https://github.com/bharani5895/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0189-rotate-array](https://github.com/bharani5895/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/bharani5895/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/bharani5895/Leetcode/tree/master/0509-fibonacci-number) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/bharani5895/Leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/bharani5895/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bharani5895/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0166-fraction-to-recurring-decimal](https://github.com/bharani5895/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/bharani5895/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/bharani5895/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/bharani5895/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/bharani5895/Leetcode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/bharani5895/Leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/bharani5895/Leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0166-fraction-to-recurring-decimal](https://github.com/bharani5895/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0257-binary-tree-paths](https://github.com/bharani5895/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/bharani5895/Leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/bharani5895/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
