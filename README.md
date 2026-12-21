@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/bharani5895/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/bharani5895/Leetcode/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/bharani5895/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0784-letter-case-permutation](https://github.com/bharani5895/Leetcode/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/bharani5895/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1002-find-common-characters](https://github.com/bharani5895/Leetcode/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/bharani5895/Leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bharani5895/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/bharani5895/Leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/bharani5895/Leetcode/tree/master/0231-power-of-two) |
+| [0784-letter-case-permutation](https://github.com/bharani5895/Leetcode/tree/master/0784-letter-case-permutation) |
 ## String Matching
 |  |
 | ------- |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bharani5895/Leetcode/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/bharani5895/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0257-binary-tree-paths](https://github.com/bharani5895/Leetcode/tree/master/0257-binary-tree-paths) |
+| [0784-letter-case-permutation](https://github.com/bharani5895/Leetcode/tree/master/0784-letter-case-permutation) |
 ## Longest Common Subsequence
 |  |
 | ------- |
