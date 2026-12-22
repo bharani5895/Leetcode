@@ -1,4 +1,4 @@
-class Solution:
+"""class Solution:
     def customSortString(self, order: str, s: str) -> str:
         i = 0
         n = len(order)
@@ -14,4 +14,19 @@ class Solution:
         for o in range(m):
             if not used[o]:
                 ans += s[o]
+        return ans"""
+
+class Solution:
+    def customSortString(self, order: str, s: str) -> str:
+        ans = ""
+
+        for ch in order:
+            for i in range(len(s)):
+                if s[i] == ch:
+                    ans += ch
+
+        for ch in s:
+            if ch not in order:
+                ans += ch
+
         return ans
