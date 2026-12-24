@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/bharani5895/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/bharani5895/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/bharani5895/Leetcode/tree/master/1002-find-common-characters) |
+| [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/bharani5895/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1668-maximum-repeating-substring](https://github.com/bharani5895/Leetcode/tree/master/1668-maximum-repeating-substring) |
 | [1768-merge-strings-alternately](https://github.com/bharani5895/Leetcode/tree/master/1768-merge-strings-alternately) |
+| [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Trie
 |  |
 | ------- |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/bharani5895/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/bharani5895/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1328-break-a-palindrome](https://github.com/bharani5895/Leetcode/tree/master/1328-break-a-palindrome) |
+| [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Linked List
 |  |
 | ------- |
