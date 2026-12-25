@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/bharani5895/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/bharani5895/Leetcode/tree/master/1002-find-common-characters) |
 | [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/bharani5895/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/bharani5895/Leetcode/tree/master/1668-maximum-repeating-substring) |
 | [1768-merge-strings-alternately](https://github.com/bharani5895/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/bharani5895/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Trie
 |  |
 | ------- |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/bharani5895/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/bharani5895/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/bharani5895/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/bharani5895/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Queue
 |  |
 | ------- |
