@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/bharani5895/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/bharani5895/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/bharani5895/Leetcode/tree/master/1002-find-common-characters) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/bharani5895/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [2405-optimal-partition-of-string](https://github.com/bharani5895/Leetcode/tree/master/2405-optimal-partition-of-string) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/bharani5895/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Divide and Conquer
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/bharani5895/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0817-linked-list-components](https://github.com/bharani5895/Leetcode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/bharani5895/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/bharani5895/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bharani5895/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bharani5895/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
