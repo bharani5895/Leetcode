@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/bharani5895/Leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/bharani5895/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bharani5895/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/bharani5895/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bharani5895/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/bharani5895/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/bharani5895/Leetcode/tree/master/0198-house-robber) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/bharani5895/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0093-restore-ip-addresses](https://github.com/bharani5895/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0125-valid-palindrome](https://github.com/bharani5895/Leetcode/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/bharani5895/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bharani5895/Leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/bharani5895/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0166-fraction-to-recurring-decimal](https://github.com/bharani5895/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
@@ -556,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/bharani5895/Leetcode/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/bharani5895/Leetcode/tree/master/0093-restore-ip-addresses) |
+| [0131-palindrome-partitioning](https://github.com/bharani5895/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/bharani5895/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0784-letter-case-permutation](https://github.com/bharani5895/Leetcode/tree/master/0784-letter-case-permutation) |
 ## Longest Common Subsequence
