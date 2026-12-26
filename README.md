@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/bharani5895/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/bharani5895/Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/bharani5895/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0221-maximal-square](https://github.com/bharani5895/Leetcode/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/bharani5895/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/bharani5895/Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/bharani5895/Leetcode/tree/master/0322-coin-change) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/bharani5895/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/bharani5895/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/bharani5895/Leetcode/tree/master/0198-house-robber) |
+| [0221-maximal-square](https://github.com/bharani5895/Leetcode/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/bharani5895/Leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/bharani5895/Leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/bharani5895/Leetcode/tree/master/0410-split-array-largest-sum) |
@@ -563,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/bharani5895/Leetcode/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/bharani5895/Leetcode/tree/master/0221-maximal-square) |
 | [0417-pacific-atlantic-water-flow](https://github.com/bharani5895/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/bharani5895/Leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/bharani5895/Leetcode/tree/master/0695-max-area-of-island) |
