@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/bharani5895/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/bharani5895/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/bharani5895/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1706-where-will-the-ball-fall](https://github.com/bharani5895/Leetcode/tree/master/1706-where-will-the-ball-fall) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/bharani5895/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bharani5895/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -540,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/bharani5895/Leetcode/tree/master/0844-backspace-string-compare) |
+| [1706-where-will-the-ball-fall](https://github.com/bharani5895/Leetcode/tree/master/1706-where-will-the-ball-fall) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bharani5895/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Pigeonhole Principle
 |  |
@@ -582,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/bharani5895/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/bharani5895/Leetcode/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/bharani5895/Leetcode/tree/master/0695-max-area-of-island) |
+| [1706-where-will-the-ball-fall](https://github.com/bharani5895/Leetcode/tree/master/1706-where-will-the-ball-fall) |
 ## Graph Theory
 |  |
 | ------- |
